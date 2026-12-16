@@ -58,14 +58,12 @@
 
 | Attribute | Description |
 | :--- | :---|
-| **Test Case ID** | UAT-A1-05|
-| **Test Scenario** | Verify booking date picker prevents selecting a check-out date earlier than or equal to the check-in date |
-| **UI Target** | Booking Engine ('/book') - Date Selection Picker |
-| **Preconditions** | User is on the **Booking Engine** ('/book') main search section |
-| **Test Steps** | 1. Open the date picker on **Booking Engine** ('/book').<br>2. Select **Check-in** date as '25 Dec 2026'.<br>3. Attempt to select **Check-out** date as '24 Dec 2026' and click **Search**. |
-| **Expected Result** | Calendar disables dates prior to check-in or displays an invalid date range warning without proceeding |
-| **Actual Result** | After selecting '12/25/2026' as Check-in, the Check-out data picker automatically disabled ats prior to and equal to Check-in and the Check-out date can be selected as one day after the Check-in date |
+| **Test Case ID** | UAT-A1-05 |
+| **Test Scenario** | Verify system prevents double booking when two guests attempt to book the last available room unit simultaneously |
+| **UI Target** | Booking Engine (`/book`) - Final Booking Submission |
+| **Preconditions** | Only **1 unit** of a room type remains available on `31 Dec 2026`, with two browser sessions (Session A & Session B) open |
+| **Test Steps** | 1. In **Session A**, submit and complete the reservation for the last unit on `31 Dec 2026`.<br>2. Immediately switch to **Session B** and submit the reservation for the same room type and date. |
+| **Expected Result** | Session A succeeds while Session B is rejected with a sold-out / room unavailable message, preventing overbooking |
+| **Actual Result** | Session A successfully booked the last available unit of `Ground Floor Non-AC - Room A` for `Fri, Dec 25 to Sat, Dec 26` (`RES-2026-50703`), while Session B immediately displayed **"Sold out for these dates - Try other dates"**, preventing double booking |
 | **Status** | PASS |
 | **Timestamp** |
-
-ksks
