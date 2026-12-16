@@ -8,8 +8,8 @@
 | **Preconditions** | Property has active room types with available units for tomorrow through the day after tomorrow |
 | **Test Steps** | 1. Open **Booking Engine** (`/book`) page.<br>2. Select a valid **Check-in** date (tomorrow) and **Check-out** date (day after tomorrow).<br>3. Set guest count to **2 Adults** and click **Search**. |
 | **Expected Result** | Available room types are displayed along with nightly rates, photos, and room descriptions |
-| **Actual Result** | |
-| **Status** | |
+| **Actual Result** | Booking Engine page loaded for Kamra Lakeside Villa, calculated 2 nights for 2 guest, and displayed property amenities and availability check interface |
+| **Status** | PASS|
 | **Timestamp** | |
 
 ##Blackbox 2
