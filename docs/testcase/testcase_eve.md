@@ -1,1 +1,72 @@
+##Blackbox 1
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | TC-BB-A1-01 |
+| **Test Scenario** | Verify available room types display properly when searching with valid check-in and check-out dates |
+| **UI Target** | Booking Engine (`/book`) — Room Search & Availability List |
+| **Preconditions** | Property has active room types with available units for tomorrow through the day after tomorrow |
+| **Test Steps** | 1. Open **Booking Engine** (`/book`) page.<br>2. Select a valid **Check-in** date (tomorrow) and **Check-out** date (day after tomorrow).<br>3. Set guest count to **2 Adults** and click **Search**. |
+| **Expected Result** | Available room types are displayed along with nightly rates, photos, and room descriptions |
+| **Actual Result** | |
+| **Status** | |
+| **Timestamp** | |
+
+##Blackbox 2
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | UAT-A1-02 |
+| **Test Scenario** | Verify guest can complete a room reservation with an add-on service and receive a booking confirmation |
+| **UI Target** | Booking Engine (`/book`) — Guest Information & Confirmation Screen |
+| **Preconditions** | Available room type and at least one active add-on service (e.g., Airport Pickup) exist in the system |
+| **Test Steps** | 1. Select an available room type and choose **1 Add-on** service.<br>2. Enter valid guest details (**Full Name**, **Email**, and **Phone Number**).<br>3. Click **Confirm Booking** / **Submit**. |
+| **Expected Result** | Reservation is created with an accurate total cost (room + add-on) and displays a confirmation screen with a unique booking code |
+| **Actual Result** | |
+| **Status** | |
+| **Timestamp** | |
+
+##Blackbox3
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | UAT-A1-03 |
+| **Test Scenario** | Verify booking form rejects submission when mandatory guest information is missing or email format is invalid |
+| **UI Target** | Booking Engine (`/book`) — Guest Details Form |
+| **Preconditions** | User has selected a room and is on the guest information input step |
+| **Test Steps** | 1. Leave the **Full Name** field empty.<br>2. Enter an invalid email address (`guest-invalid-email`) in the **Email** field.<br>3. Click **Confirm Booking** / **Submit**. |
+| **Expected Result** | Form blocks submission and displays clear validation error messages on the required/invalid fields |
+| **Actual Result** | |
+| **Status** | |
+| **Timestamp** | |
+
+##blackbox 4
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | UAT-A1-04 |
+| **Test Scenario** | Verify booking date picker prevents selecting a check-out date earlier than or equal to the check-in date |
+| **UI Target** | Booking Engine (`/book`) — Date Selection Picker |
+| **Preconditions** | User is on the **Booking Engine** (`/book`) main search section |
+| **Test Steps** | 1. Open the date picker on **Booking Engine** (`/book`).<br>2. Select **Check-in** date as `25 Dec 2026`.<br>3. Attempt to select **Check-out** date as `24 Dec 2026` and click **Search**. |
+| **Expected Result** | Calendar disables dates prior to check-in or displays an invalid date range warning without proceeding |
+| **Actual Result** | |
+| **Status** | |
+| **Timestamp** | |
+
+##blackbox 5
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | UAT-A1-04 |
+| **Test Scenario** | Verify booking date picker prevents selecting a check-out date earlier than or equal to the check-in date |
+| **UI Target** | Booking Engine (`/book`) — Date Selection Picker |
+| **Preconditions** | User is on the **Booking Engine** (`/book`) main search section |
+| **Test Steps** | 1. Open the date picker on **Booking Engine** (`/book`).<br>2. Select **Check-in** date as `25 Dec 2026`.<br>3. Attempt to select **Check-out** date as `24 Dec 2026` and click **Search**. |
+| **Expected Result** | Calendar disables dates prior to check-in or displays an invalid date range warning without proceeding |
+| **Actual Result** | |
+| **Status** | |
+| **Timestamp** | |
+
+
 
