@@ -50,8 +50,8 @@
 | **Preconditions** | User is on the **Booking Engine** (`/book`) main search section |
 | **Test Steps** | 1. Open the date picker on **Booking Engine** (`/book`).<br>2. Select **Check-in** date as `25 Dec 2026`.<br>3. Attempt to select **Check-out** date as `24 Dec 2026` and click **Search**. |
 | **Expected Result** | Calendar disables dates prior to check-in or displays an invalid date range warning without proceeding |
-| **Actual Result** | |
-| **Status** | |
+| **Actual Result** | After selecting the date as check-in, the check-out date picker automatically disabled dates prior and equal to check-in and the check-out date can be selected for the day after check-in |
+| **Status** | PASS|
 | **Timestamp** | |
 
 ##blackbox 5
