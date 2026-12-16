@@ -60,3 +60,17 @@
 | **Timestamp** | 16/12/2026 18:56 |
 | **Evidence** |
 
+### TC-BB-A2-5
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | TC-BB-A2-05 |
+| **Test Scenario** | Verify system prevents check-out when guest folio still has unpaid balance or unsettled bills |
+| **UI Target** | Front Desk / Check-out Modal (step 1: Bill) |
+| **Preconditions** | User is logged in as 'Gita Menon', Guest 'Sneha Iyer' in Room '102' has an unpaid balance ('₹15,880.00' check-out total and an unposted Laundry bill) |
+| **Test Steps** | 1. Go to the **Today** page under **Departures** (or **In House** list) and locate Guest 'Sneha Iyer' (Room '102').<br>2. Click the **Check out** button without settling the unpaid folio balance. |
+| **Expected Result** | System blocks immediate check-out, displays an unpaid balance alert/prompt, and keeps guest status as 'IN-HOUSE' |
+| **Actual Result** | System opened the Check-out modal, blocked progression by disabling the 'Continue' button, and displayes alerts: "Collect ₹15,880.00 before departure." and "1 bill(s) for this stay are not on the guest's bill yet: Laundry LND-2026-262886 (Ready). Post them to the room or settle them before check-out." |
+| **Status** | PASS|
+| **Timestamp** | 16/12/2026 18:56 |
+| **Evidence** |
