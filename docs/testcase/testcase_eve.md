@@ -22,8 +22,8 @@
 | **Preconditions** | Available room type and at least one active add-on service (e.g., Airport Pickup) exist in the system |
 | **Test Steps** | 1. Select an available room type and choose **1 Add-on** service.<br>2. Enter valid guest details (**Full Name**, **Email**, and **Phone Number**).<br>3. Click **Confirm Booking** / **Submit**. |
 | **Expected Result** | Reservation is created with an accurate total cost (room + add-on) and displays a confirmation screen with a unique booking code |
-| **Actual Result** | |
-| **Status** | |
+| **Actual Result** | Booking confirmed screen appeared displaying reference code for room with Breakfast + Dinner package, dates, guest count, and accurate total amount |
+| **Status** | PASS |
 | **Timestamp** | |
 
 ##Blackbox3
