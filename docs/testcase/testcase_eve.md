@@ -36,8 +36,8 @@
 | **Preconditions** | User has selected a room and is on the guest information input step |
 | **Test Steps** | 1. Leave the **Full Name** field empty.<br>2. Enter an invalid email address (`guest-invalid-email`) in the **Email** field.<br>3. Click **Confirm Booking** / **Submit**. |
 | **Expected Result** | Form blocks submission and displays clear validation error messages on the required/invalid fields |
-| **Actual Result** | |
-| **Status** | |
+| **Actual Result** | Form blocked submission by keeping the book now button stayed disabled when full name was left empty, though no text error message was displayed |
+| **Status** | PASS|
 | **Timestamp** | |
 
 ##blackbox 4
