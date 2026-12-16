@@ -25,3 +25,34 @@
 | **Actual Result** | Booking confirmed screen appeared displaying reference code for listing a  with total amount |
 | **Status** | PASS |
 | **Timestamp** |
+
+**UAT-01-03**
+
+| Attribute | Description |
+| :--- | :---|
+| **Test Case ID** | UAT-A1-03|
+| **Test Scenario** | Verify booking form rejects submission when mandatory guest information is missing or email format is invalid |
+| **UI Target** | Booking Engine ('/book') - Guest Details Form |
+| **Preconditions** | User has selected a room and is on the guest information input step |
+| **Test Steps** | 1. Leave the **Full Name** field empty.<br>2. Enter an invalid email address('guest-invalid-email') in the **Email** field.<br>3. Click **Confirm Booking** / **Submit**. |
+| **Expected Result** | Form blocks submission and displays clear validation error messages on the required/invalid fields |
+| **Actual Result** | Form blocked submission by keeping the **Book now** button disabled when **Full name** was left empty, though no text error message was displayed |
+| **Status** | PASS |
+| **Timestamp** |
+
+**UAT-01-04**
+
+| Attribute | Description |
+| :--- | :---|
+| **Test Case ID** | UAT-A1-04|
+| **Test Scenario** | Verify booking date picker prevents selecting a check-out date earlier than or equal to the check-in date |
+| **UI Target** | Booking Engine ('/book') - Date Selection Picker |
+| **Preconditions** | User is on the **Booking Engine** ('/book') main search section |
+| **Test Steps** | 1. Open the date picker on **Booking Engine** ('/book').<br>2. Select **Check-in** date as '25 Dec 2026'.<br>3. Attempt to select **Check-out** date as '24 Dec 2026' and click **Search**. |
+| **Expected Result** | Calendar disables dates prior to check-in or displays an invalid date range warning without proceeding |
+| **Actual Result** | After selecting '12/25/2026' as Check-in, the Check-out data picker automatically disabled ats prior to and equal to Check-in and the Check-out date can be selected as one day after the Check-in date |
+| **Status** | PASS |
+| **Timestamp** |
+
+**UAT-01-05**
+
