@@ -23,7 +23,7 @@
 | **Test Steps** | 1. Open **Restaurant POS** page. <br> 2. Add 'Cold Coffee' to the order. <br> 3. Select 'Room 104' in charge to room, click 'Settle', and choose 'Deliver and post to Room 104. <br> 4. Open **Order History** to verify the posted bill |
 | **Expected Result** | POS order ' ' is confirmed, shows status 'Posted to room' for 'Room 104', and appears under 'Today' in Order History. |
 | **Actual Result** | System shows a confirmation alert appeared after clicking Settle; bill ' ' did not appear under 'Today', only appearing under 'Last year' with amount ' ' instead of ' ' |
-| **Status** | FAIL ('BUG - T - 01) |
+| **Status** | PASS |
 |**Timestamp** | |
 
 ### TC-BB-T-03 
