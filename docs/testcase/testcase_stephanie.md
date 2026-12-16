@@ -28,4 +28,20 @@
 | **Actual Result** | Guest 'El' successfully moved from Room '105' to Room '106' under the 'In House' tab ('Dec 16 - Dec 17 . 1 night', Walk-in, Paid |
 | **Status** | PASS|
 | **Timestamp** | 16/12/2026 18:09 |
-| **Evidence** | 
+| **Evidence** |
+
+### TC-BB-A2-3
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | TC-BB-A2-03 |
+| **Test Scenario** | Verify extending an In-House guest's stay updates check-out ate and reservation duration |
+| **UI Target** | In House List / Reservation Detail / Tape Chart |
+| **Preconditions** | User is logged in as 'Gita Menon', Guest 'El' is currently 'IN-HOUSE' in Room '106' ('Dec 16 - Dec 17 . 1 night'), and room '106' is available for the next night |
+| **Test Steps** | 1. Open the active reservation for Guest 'El' in Room '106'.<br>2. Extend the stay uration by +1 night (changing check-out date from 'Dec 17' to 'Dec 18, 2026')<br>3. Save the updated reservation and verify the **In House** list. |
+| **Expected Result** | Check-out date extends by 1 night ('Dec 16 - Dec 18 . 2 night') on the Front Desk schedule |
+| **Actual Result** | Guest 'El' stay duration in Room '106' successfully updated to 'Dec 16 - Dec 18 . 2 nights under the 'In House' tab |
+| **Status** | PASS|
+| **Timestamp** | 16/12/2026 18:32 |
+| **Evidence** |
+
