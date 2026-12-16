@@ -45,3 +45,18 @@
 | **Timestamp** | 16/12/2026 18:32 |
 | **Evidence** |
 
+### TC-BB-A2-4
+
+| Attribute | Description |
+| :--- | :--- |
+| **Test Case ID** | TC-BB-A2-04 |
+| **Test Scenario** | Verify system blocks/warns check-in when assigned room has 'DIRTY' status |
+| **UI Target** | Front Desk / Check-in Modal (step 3: Room) |
+| **Preconditions** | User is logged in as 'Gita Menon', Guest 'Meera Pillai' has a reservation due for check-in today, and assigned Room '205' has status 'DIRTY' |
+| **Test Steps** | 1. Open **Today** page and click **Check in** on Guest 'Meera Pillai' under **Arrivals**.<br>2. Proceed to step **3 Room** where Room '205' ('DIRTY') is assigned. <br>3. Observe system validation on the dirty room  assignment. |
+| **Expected Result** | System display a warning message that Room '205' is not clean and prevents check-in completion |
+| **Actual Result** | System flagged Room '205' with 'Dirty' badge and displayed warning: "This room is not cleaned yet. Pick a clean room, or ask housekeeping first." with a 'Change room or upgrade' prompt |
+| **Status** | PASS|
+| **Timestamp** | 16/12/2026 18:56 |
+| **Evidence** |
+
