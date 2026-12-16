@@ -60,10 +60,10 @@
 | :--- | :---|
 | **Test Case ID** | UAT-A1-05 |
 | **Test Scenario** | Verify system prevents double booking when two guests attempt to book the last available room unit simultaneously |
-| **UI Target** | Booking Engine (`/book`) - Final Booking Submission |
-| **Preconditions** | Only **1 unit** of a room type remains available on `31 Dec 2026`, with two browser sessions (Session A & Session B) open |
-| **Test Steps** | 1. In **Session A**, submit and complete the reservation for the last unit on `31 Dec 2026`.<br>2. Immediately switch to **Session B** and submit the reservation for the same room type and date. |
+| **UI Target** | Booking Engine ('/book') - Final Booking Submission |
+| **Preconditions** | Only **1 unit** of a room type remains available on '31 Dec 2026', with two browser sessions (Session A & Session B) open |
+| **Test Steps** | 1. In **Session A**, submit and complete the reservation for the last unit on '31 Dec 2026'.<br>2. Immediately switch to **Session B** and submit the reservation for the same room type and date. |
 | **Expected Result** | Session A succeeds while Session B is rejected with a sold-out / room unavailable message, preventing overbooking |
-| **Actual Result** | Session A successfully booked the last available unit of `Ground Floor Non-AC - Room A` for `Fri, Dec 25 to Sat, Dec 26` (`RES-2026-50703`), while Session B immediately displayed **"Sold out for these dates - Try other dates"**, preventing double booking |
+| **Actual Result** | Session A successfully booked the last available unit of date , while Session B immediately displayed **"Sold out for these dates - Try other dates"**, preventing double booking |
 | **Status** | PASS |
 | **Timestamp** |
