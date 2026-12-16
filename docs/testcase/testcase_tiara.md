@@ -34,9 +34,9 @@
 | **UI Target** | Restaurant POS Screen ('Poolside Bar') - 'Charge to room (optional)' dropdown |
 | **Preconditions** | User is logged in and 'Room 104' is available in the room charge selector |
 | **Test Steps** | 1. Open **Restaurant POS** page. <br> 2. Click the **Charge to room (optional)** dropdown field on the right panel. <br> 3. Inspect the list of available rooms displayed in the dropdown |
-| **Expected Result** | POS order ' ' is confirmed, shows status 'Posted to room' for 'Room 104', and appears under 'Today' in Order History. |
-| **Actual Result** | |
-| **Status** |  |
+| **Expected Result** | Dropdown only lists occupied rooms and hides vacant rooms . |
+| **Actual Result** | Dropdown only displayed occupied rooms and successfully excluded all vacant rooms  |
+| **Status** | PASS |
 |**Timestamp** | |
 
 ### TC-BB-T-04
@@ -48,8 +48,8 @@
 | **Preconditions** | User is logged in with a non-admin or restricted operational role |
 | **Test Steps** | 1. Login using a restricted staff account (or test role switch via profile menu) <br> 2. Attempt to open restricted finance, Night audit, or backend /app pages. <br> 3. Observe the UI response |
 | **Expected Result** | System denies access and displays a "Not Permitted" ,message or restricts the menu item|
-| **Actual Result** | |
-| **Status** |  |
+| **Actual Result** | System blocked access and displayed a **Not Permitted** modal stating: "User gm@kamra.local does not have doctype access via role permission for document Page — No permission for Page" |
+| **Status** | PASS |
 |**Timestamp** | |
 
 ### TC-BB-T-05
@@ -61,6 +61,6 @@
 | **Preconditions** | Browser has no active login session (Private/Incognito window) |
 | **Test Steps** | 1. Open a new Private/Incognito browser window. <br> 2. Enter `https://demo.kamrapms.com/kamra` directly in the address bar and press enter. <br> 3. Observe whether protected operational data is blocked |
 | **Expected Result** | Browser automatically redirects to the login/entry screen and blocks access to internal room or guest records|
-| **Actual Result** | |
-| **Status** |  |
+| **Actual Result** | Browser automatically redirected to the Kamra PMS sign-in screen, and block access to all internal room and guest records |
+| **Status** | PASS |
 |**Timestamp** | |
