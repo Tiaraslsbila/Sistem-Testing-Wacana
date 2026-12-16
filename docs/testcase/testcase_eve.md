@@ -6,7 +6,7 @@
 | **Test Scenario** | Verify guest can search available rooms on the booking engine with valid check-in, check-out dates, and guest count |
 | **UI Target** | Booking Engine ('/book') - Room Availability Search |
 | **Preconditions** | Property has active room types with available units for the selected dates |
-| **Test Steps** | 1. Open **Booking Engine ('/book') page.<br>2. Select valid **Check-in** and **Check-out** dates.<br>3. Set guest count to **2 Adults** and click **Search**. |
+| **Test Steps** | 1. Open **Booking Engine** ('/book') page.<br>2. Select valid **Check-in** and **Check-out** dates.<br>3. Set guest count to **2 Adults** and click **Search**. |
 | **Expected Result** | available room types are displayed accurately with nightly rates, photos, and room descriptions |
 | **Actual Result** | Booking Engine page loaded for Kamra Lakeside Villa, calculated 2 nights for 2 guests, and displayed property amenities and availability check interface |
 | **Status** | PASS |
@@ -26,7 +26,7 @@
 | **Status** | PASS |
 | **Timestamp** |
 
-**UAT-01-03**
+**UAT-A1-03**
 
 | Attribute | Description |
 | :--- | :---|
@@ -40,7 +40,7 @@
 | **Status** | PASS |
 | **Timestamp** |
 
-**UAT-01-04**
+**UAT-A1-04**
 
 | Attribute | Description |
 | :--- | :---|
@@ -54,5 +54,17 @@
 | **Status** | PASS |
 | **Timestamp** |
 
-**UAT-01-05**
+**UAT-A1-05**
+
+| Attribute | Description |
+| :--- | :---|
+| **Test Case ID** | UAT-A1-05|
+| **Test Scenario** | Verify booking date picker prevents selecting a check-out date earlier than or equal to the check-in date |
+| **UI Target** | Booking Engine ('/book') - Date Selection Picker |
+| **Preconditions** | User is on the **Booking Engine** ('/book') main search section |
+| **Test Steps** | 1. Open the date picker on **Booking Engine** ('/book').<br>2. Select **Check-in** date as '25 Dec 2026'.<br>3. Attempt to select **Check-out** date as '24 Dec 2026' and click **Search**. |
+| **Expected Result** | Calendar disables dates prior to check-in or displays an invalid date range warning without proceeding |
+| **Actual Result** | After selecting '12/25/2026' as Check-in, the Check-out data picker automatically disabled ats prior to and equal to Check-in and the Check-out date can be selected as one day after the Check-in date |
+| **Status** | PASS |
+| **Timestamp** |
 
