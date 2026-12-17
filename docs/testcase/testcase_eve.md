@@ -8,7 +8,7 @@
 | **Preconditions** | Property has active room types with available units for the selected dates |
 | **Test Steps** | 1. Open **Booking Engine** ('/book') page.<br>2. Select valid **Check-in** and **Check-out** dates.<br>3. Set guest count to **2 Adults** and click **Search**. |
 | **Expected Result** | available room types are displayed accurately with nightly rates, photos, and room descriptions |
-| **Actual Result** | Booking Engine page loaded for Kamra Lakeside Villa, calculated 2 nights for 2 guests, and displayed property amenities and availability check interface |
+| **Actual Result** | Booking Engine page loaded for Kamra Demo Palace, calculated 2 nights for 2 guests, and displayed property amenities and availability check interface |
 | **Status** | PASS |
 | **Timestamp** |
 
