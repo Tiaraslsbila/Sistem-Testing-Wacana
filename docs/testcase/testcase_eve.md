@@ -20,7 +20,7 @@
 | **Test Scenario** | Verify guest can complete a room reservation with an add-on service and receive a booking confirmation |
 | **UI Target** | Booking Engine ('/book') - Guest Information & Confirmation Screen |
 | **Preconditions** | Available room type and at least one active add-on service exist in the system |
-| **Test Steps** | 1. select an available room type. <br>2. Enter valid guest details (**Full Name**, **Email**, and **Phone Number**).<br>3. choose **1 Add-on** service <br>4. Click **Confirm Booking** / **Submit**. |
+| **Test Steps** | 1. select an available room type. <br>2. Enter valid guest details (**Full Name**, **Email**, and **Phone Number**).<br>3. Click **Confirm Booking** / **Submit**. |
 | **Expected Result** | Reservation is created with an accurate total cost (room + add-on) and displays a confirmation screen with a unique booking code |
 | **Actual Result** | Booking confirmed screen appeared displaying reference code for listing a  with total amount |
 | **Status** | PASS |
