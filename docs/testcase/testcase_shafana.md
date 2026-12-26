@@ -4,9 +4,9 @@
 | **Test Case ID** | TC-BB-A3-01. |
 | **Test Scenario** | Verify adding an extra charge item to Folio & Billing updates the Guest folio list and total balance. |
 | **UI Target** | Room Board - Folio & Billing. |
-| **Preconditions** | User is logged in as Front Desk, Room '102' has status 'OCCUPIED' with an active guest ('Lyer') and initial Guest folio balance of 0.00. |
-| **Test Steps** | 1. Open **Room Board** page. <br> 2. Click on Room '102' card with 'OCCUPIED' status and active guest ('Lyer'). <br> 3. Go to Folio & Billing tab. <br> 4. Under Post a charge, select Type 'Laundry', enter 'Wash & Rinse Clot' in What for form, enter 10000 in Amount (before tax), and submit Post charge by click the Post charge. |
-| **Expected Result** | 'Wash & Rinse Cloth' item appears under recent lines in Room '102; Folio & Billing, and total balances in Guest folio from 0.00 to 10,000.00. |
+| **Preconditions** | User is logged in as Front Desk, Room '201' has status 'OCCUPIED' with an active guest ('Nair') and initial Guest folio balance of 0.00. |
+| **Test Steps** | 1. Open **Room Board** page. <br> 2. Click on Room '201' card with 'OCCUPIED' status and active guest ('Nair'). <br> 3. Go to Folio & Billing tab. <br> 4. Under Post a charge, select Type 'Laundry', enter 'Wash & Rinse Clot' in What for form, enter 10000 in Amount (before tax), and submit Post charge by click the Post charge. |
+| **Expected Result** | 'Wash & Rinse Cloth' item appears under recent lines in Room '201'; Folio & Billing, and total balances in Guest folio from 0.00 to 10,000.00. |
 | **Actual Result** | 'Wash & Rinse Cloth' item successfully appears in recent lines and total balance updates from 0.00 to 10,000.00 in Guest folio. |
 | **Status** | PASS. |
 | **Timestamp** | 16/12/26 18:51. |
