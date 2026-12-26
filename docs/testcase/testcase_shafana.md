@@ -64,8 +64,8 @@
 | **Test Case ID** | TC-BB-A3-05. |
 | **Test Scenario** | Verify daily Night Audit execution closes the operational day and generates a downloadable CSV Report. |
 | **UI Target** | Nigh Audit |
-| **Preconditions** | User is logged in as Accountant / General Manager with 'kamra Beach Homestay' Operational status 'Ready' for business date. |
-| **Test Steps** | 1. Open **Night Audit** page. <br> 2. Click Close the day on 'Kamra Beach Homestay'. <br> 3. Review the pre-close checklist (11 of 12 checks clear) and click Close 16 Dec 2026. <br> 4. Click Export CSV on the completed Night audit report section. |
+| **Preconditions** | User is logged in as Accountant / General Manager with 'Kamra Lakeside Villa' Operational status 'Ready' for business date. |
+| **Test Steps** | 1. Open **Night Audit** page. <br> 2. Click Close the day on 'Kamra Lakeside Villa'. <br> 3. Review the pre-close checklist (12 of 12 checks clear) and click Close 16 Dec 2026. <br> 4. Click Export CSV on the completed Night audit report section. |
 | **Expected Result** | Daily audit charges / no-shows are posted, the property's business date advances to 17 Dec 2026, status updates to 'Closed' / 'Completed', and a valid CSV audit report file is downloaded. |
 | **Actual Result** | Night audit completes with status 'Closed' and 'Completed', posts 2.700,00 (1 no-shows) advanced business date to 17 Dec 2026, and provides downloadable Export CSV report. |
 | **Status** | PASS. |
