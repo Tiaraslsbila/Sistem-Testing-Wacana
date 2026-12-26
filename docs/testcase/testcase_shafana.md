@@ -49,7 +49,7 @@
 | **Test Case ID** | TC-BB-A3-04. |
 | **Test Scenario** | Verify system rejects zero or negative payment amounts on the Guest folio payment form. |
 | **UI Target** | Room Board - Folio & Billing (Take a Payment). |
-| **Preconditions** | User is logged in as Front Desk, Room '104' has status 'OCCUPIED' with an active guest ('Sharma') and an outstanding Guest folio balance of 20.000,00. |
+| **Preconditions** | User is logged in as Front Desk, Room '104' has status 'OCCUPIED' with an active guest ('Sharma') and an outstanding Guest folio balance of 2.550,00. |
 | **Test Steps** | 1. Open **Room Board** page. <br> 2. Click on Room '104' card with 'OCCUPIED' status and active guest ('Sharma'). <br> 3. Go to Folio & Billing tab and scroll down to Take a payment form. <br> 4. Submit payment by select payment mode in How 'Bank Transfer' and enter -5000 into the Amount field. <br> 5. Attempt to click the Record payment button or enter. |
 | **Expected Result** | System blocks the transaction (disables submission or display a validation error indicating the payment amount must be greater than zero) and leaves the Guest folio balance unchanged. |
 | **Actual Result** | The Record payment button automatically becomes disabled / unclickable when -5000 is entered in the Amount field and leaving Room '104' Guest folio balance unchanged (2.550,00). |
