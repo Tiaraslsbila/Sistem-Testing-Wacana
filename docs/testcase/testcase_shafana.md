@@ -34,10 +34,10 @@
 | **Test Case ID** | TC-BB-A3-03. |
 | **Test Scenario** | Verify full payment collection settles the folio balance to zero and allows successful guest Check out. |
 | **UI Target** | Room Board - Folio & Billing (Checked Out) |
-| **Preconditions** | User is logged in as Front Desk, Room '102' has status 'OCCUPIED' with an active guest ('Lyer'), and an unpaid balanace (15,880.00). |
-| **Test Steps** | 1. Open **Room Board** page. <br> 2. Click on Room '102' card with 'OCCUPIED' status and active guest ('Lyer'). <br> 3. Go to Folio & Billing tab and scroll down to Take a payment form. <br> 4. Select a payment mode in How (e.g, 'Cash'), enter exact remaining balance 15,880.00, and submit payment by click Report payment. <br> 5. Go to Now tab and click Check out. <br> 6. Finalize the Check out process. |
-| **Expected Result** | Pending laundry bill is posted to folio, full balance it settled to 0.00 (Paid), confirmation message 'Sneha Lyer is checked out.' is displayed, and Room '102' transition from 'OCCUPIED' to 'VACANT / DIRTY'. |
-| **Actual Result** | Pending laundry bill is posted, full payment is settled (balance 0.00), and Check out succeeds with confirmation message 'Sneha Lyer is checked out', generated invoice, and Room '102' updates to 'DIRTY'. |
+| **Preconditions** | User is logged in as Front Desk, Room '201' has status 'OCCUPIED' with an active guest ('Nair'), and an unpaid balanace (15,880.00). |
+| **Test Steps** | 1. Open **Room Board** page. <br> 2. Click on Room '201' card with 'OCCUPIED' status and active guest ('Nair'). <br> 3. Go to Folio & Billing tab and scroll down to Take a payment form. <br> 4. Select a payment mode in How (e.g, 'Cash'), enter exact remaining balance 15,880.00, and submit payment by click Report payment. <br> 5. Go to Now tab and click Check out. <br> 6. Finalize the Check out process. |
+| **Expected Result** | Pending laundry bill is posted to folio, full balance it settled to 0.00 (Paid), confirmation message 'Priya Nair is checked out.' is displayed, and Room '201' transition from 'OCCUPIED' to 'VACANT / DIRTY'. |
+| **Actual Result** | Pending laundry bill is posted, full payment is settled (balance 0.00), and Check out succeeds with confirmation message 'Priya Nair is checked out', generated invoice, and Room '201' updates to 'DIRTY'. |
 | **Status** | PASS. |
 | **Timestamp** | 16/12/26 20:09. |
 
