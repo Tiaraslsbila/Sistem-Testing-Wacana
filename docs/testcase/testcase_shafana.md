@@ -19,10 +19,10 @@
 | **Test Case ID** | TC-BB-A3-02. |
 | **Test Scenario** | Verify split billing separates corporate folio from Guest folio on an occupied room. |
 | **UI Target** | Room Board - Folio & Billing. |
-| **Preconditions** | User is logged in as Front Desk, Room '102' has status 'OCCUPIED' with an active guest ('Lyer'), has both room charges and minibar / incidental charges (1,00,731.60), and a Corporate account is linked. |
-| **Test Steps** | 1. Open **Room Board** page. <br> 2. Click on Room '102' card with 'OCCUPIED' status and active guest ('Lyer'). <br> 3. Go to Folio & Billing tab. <br> 4. Click Open full folio. <br> 5. Create/assign a Company folio by click Split folio alongside existing Guest folio, and save. |
-| **Expected Result** | Two separate folios ('Guest folio' and 'Company folio') appear under the Folios section for Room '102' with individual balances. |
-| **Actual Result** | 'Company folio' is successfully created alongside 'Guest folio' under folios on Room '102'. |
+| **Preconditions** | User is logged in as Front Desk, Room '201' has status 'OCCUPIED' with an active guest ('Nair'), has both room charges and minibar / incidental charges (1,00,731.60), and a Corporate account is linked. |
+| **Test Steps** | 1. Open **Room Board** page. <br> 2. Click on Room '201' card with 'OCCUPIED' status and active guest ('Nair'). <br> 3. Go to Folio & Billing tab. <br> 4. Click Open full folio. <br> 5. Create/assign a Company folio by click Split folio alongside existing Guest folio, and save. |
+| **Expected Result** | Two separate folios ('Guest folio' and 'Company folio') appear under the Folios section for Room '201' with individual balances. |
+| **Actual Result** | 'Company folio' is successfully created alongside 'Guest folio' under folios on Room '201'. |
 | **Status** | PASS. |
 | **Timestamp** | 16/12/26 19:41. |
 
